@@ -3,12 +3,16 @@
 <style>:root{--ink:#162f29;--green:#164e3a;--lime:#d2f687;--line:#d2d8ca;--paper:#f7f8f1}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;word-break:keep-all}button,input{font:inherit}button{cursor:pointer;color:inherit}button:focus-visible,canvas:focus-visible,input:focus-visible{outline:3px solid #249667;outline-offset:2px}header{height:72px;display:flex;align-items:center;padding:0 max(4%,calc((100vw - 1370px)/2));gap:64px;border-bottom:1px solid #d6dbce;background:#fbfcf6}.brand{display:flex;align-items:center;gap:11px;color:#183a2d;white-space:nowrap;font:italic 900 clamp(20px,2vw,29px)/1 "Arial Black",Arial,sans-serif;letter-spacing:-1.7px}.crest{width:35px;height:37px;background:var(--green);clip-path:polygon(0 0,100% 0,95% 65%,83% 82%,50% 100%,17% 82%,5% 65%);display:grid;place-items:center;color:var(--lime);font:26px/1 system-ui;padding-bottom:4px}nav{display:flex;height:100%;gap:28px}nav button,.help{border:0;background:none;font-weight:700;font-size:15px}nav button{color:#67756a;position:relative;padding:0 4px}nav .current{color:var(--green)}nav .current:after{content:"";height:3px;background:var(--green);position:absolute;bottom:0;left:0;right:0}.help{display:flex;align-items:center;gap:8px;margin-left:auto;white-space:nowrap}.help b{border:1.6px solid currentColor;font:700 13px/17px Arial;border-radius:100%;text-align:center;width:19px;height:19px}main{width:92%;max-width:1370px;margin:0 auto 28px}.heading{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;padding:30px 0 22px}.eyebrow,.ctitle small{font:800 11px/1.1 Arial,sans-serif;letter-spacing:1.8px;color:var(--green)}.eyebrow{display:flex;align-items:center;gap:8px}.eyebrow i{width:17px;height:8px;background:repeating-linear-gradient(116deg,var(--green) 0 3px,transparent 3px 5px)}h1,h2,p{margin:0}h1{font-size:clamp(32px,3.3vw,52px);line-height:1.18;letter-spacing:-2.5px;font-weight:850;margin:8px 0}p{line-height:1.5;color:#5d6c60;font-size:16px}.modes{display:flex;align-items:center;border:1px solid var(--line);border-radius:10px;padding:4px;background:#eaeee4;flex-shrink:0;gap:2px}.modes button{border:0;background:none;padding:8px 15px;font-weight:650;color:#627367;border-radius:7px;font-size:14px}.modes button[aria-pressed=true]{background:var(--green);color:white;box-shadow:0 1px 3px #25462b33}.frame{overflow:hidden;border:1px solid #778c7a;border-radius:17px;background:#193e31;box-shadow:0 4px 16px #243b2610}.stage{height:clamp(360px,54vh,650px);position:relative;overflow:hidden;background:#c3d5be;isolation:isolate}canvas{display:block;width:100%;height:100%;touch-action:manipulation}.hud,.view,.pause{position:absolute;pointer-events:none}.hud{top:18px}.score{left:18px;background:#143a30f2;color:#eeffea;display:flex;padding:9px 16px;align-items:center;gap:14px;border:1px solid #658471;border-radius:10px;box-shadow:0 3px 8px #17392e22}.score div{display:grid;gap:1px;text-align:center}.score small{font-weight:650;font-size:12px;color:#d7e4d7}.score strong{font:800 29px/1 Arial,sans-serif;font-variant-numeric:tabular-nums}.score div:first-child strong{color:var(--lime)}.score>span{font-size:24px;font-weight:300;color:#809b80}.distance{right:18px;border-radius:24px;background:#f7faecdf;padding:8px 12px;display:flex;align-items:baseline;gap:5px;font-size:13px;font-weight:600;color:var(--ink);border:1px solid #82938077}.distance strong{font:800 17px/1 Arial;font-variant-numeric:tabular-nums}.rangeIcon{font-size:17px}.view,.pause{bottom:14px;color:white;background:#14392fd9;border:1px solid #a3b6a079;border-radius:20px}.view{left:18px;padding:6px 10px;font-size:12px;font-weight:700;display:flex;align-items:center;gap:6px}.view i{background:#cced87;width:7px;height:7px;border-radius:50%}.pause{right:16px;width:36px;height:36px;font-weight:800;pointer-events:auto}.strip{height:46px;color:#e8f1e7;display:flex;align-items:center;justify-content:space-between;padding:0 18px;font-size:14px}.strip div{display:flex;align-items:center;gap:11px}.strip i{height:12px;width:1px;background:#718779}.stripIcon{font-size:25px;transform:skew(-16deg);color:var(--lime)}.strip button{color:#e7f3de;background:none;border:0;font-size:14px;font-weight:600}.strip button span{font-size:20px;vertical-align:-1px}.controls{display:flex;align-items:center;margin-top:18px;padding:19px 24px;gap:24px;background:#fffef8;border:1px solid var(--line);border-radius:14px}.ctitle{padding-right:25px;border-right:1px solid var(--line);flex-shrink:0}.ctitle h2{font-size:19px;letter-spacing:-1px;margin-top:3px}.keys{display:flex;align-items:center;justify-content:space-around;flex:1;gap:8px}.keys button{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:650;background:none;border:0;touch-action:none;user-select:none;padding:6px 2px}.keys kbd{min-width:36px;height:31px;padding:4px 9px;display:grid;place-items:center;border:1px solid #b4beb1;border-bottom-width:3px;border-radius:7px;background:#f2f4ed;font:700 15px/1 Arial;color:#264a37}.keys button.active kbd{background:var(--lime);border-color:#6f9652;transform:translateY(1px)}#notice{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);background:#153c31f2;color:white;padding:9px 15px;border-radius:20px;font-weight:650;font-size:14px;pointer-events:none;text-align:center}#notice:empty{display:none}#paused{position:absolute;inset:0;background:#15322c7d;display:grid;align-content:center;justify-items:center;gap:12px;color:white;font-weight:800;font-size:25px}#paused[hidden]{display:none}#resume,.save{background:var(--lime);border:0;border-radius:8px;padding:10px 18px;font-size:16px;font-weight:750;color:var(--green)}dialog{border:1px solid var(--line);border-radius:18px;color:var(--ink);background:var(--paper);padding:24px;width:min(440px,94vw);max-height:88vh;box-shadow:0 18px 70px #0d211f37}dialog::backdrop{background:#112a2270}.dialoghead{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}.dialoghead h2{font-size:24px;letter-spacing:-1px}.dialoghead button{font-size:22px;border:1px solid var(--line);background:white;border-radius:50%;height:34px;width:34px}.fields{display:grid;gap:8px;margin:16px 0}.fields label{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:15px}.fields input{width:80px;padding:5px 8px;text-align:right;border-radius:6px;border:1px solid #b7c3b4}.fields small{font-size:13px}.helpList{line-height:1.7;padding-left:22px}#modalContent .hint{font-size:14px}.tag{display:inline-block;font-size:13px;color:#345d3e;background:#e3ebce;padding:4px 9px;border-radius:20px;margin-bottom:8px}@media(max-width:740px){header{height:60px;gap:20px;padding:0 4%}nav{gap:10px}nav button,.help{font-size:14px}.heading{padding:20px 0 14px;align-items:start;flex-wrap:wrap}.heading p{font-size:14px}.modes button{padding:6px 10px}.stage{height:clamp(330px,52vh,520px)}.controls{gap:10px;flex-wrap:wrap;padding:13px}.ctitle{border:0}.ctitle small{display:none}.ctitle h2{font-size:16px}.keys{flex-basis:100%;justify-content:space-between}.keys button{flex-direction:column;gap:4px;font-size:13px}.hud{top:10px}.score{left:10px;padding:7px 10px;gap:8px}.score strong{font-size:22px}.distance{right:10px;padding:6px 8px}.help b{display:none}#notice{bottom:52px;max-width:80%;width:max-content}}@media(max-width:420px){header{gap:10px}.brand{gap:5px;font-size:18px}.crest{width:28px;height:30px;font-size:21px}.help{padding:0}.heading{gap:10px}.controls{margin-top:10px}.frame{border-radius:12px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 
 button.distance{pointer-events:auto;cursor:pointer}#modalContent a{color:var(--green)}
+
+button.distance{display:grid;gap:4px;border-radius:10px;min-width:132px}
+.readout{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.readout b{font-variant-numeric:tabular-nums}.readout[hidden]{display:none}
 </style>
 <header><div class="brand"><span class="crest" aria-hidden="true">⚔</span><span>PISTE CLUB</span></div><nav><button id="arenaTab" class="current">연습장</button><button id="settings">거리 설정</button></nav><button id="help" class="help"><b>?</b> 조작 안내</button></header>
 <main><section class="heading"><div><div class="eyebrow"><i></i> FOIL TRAINING</div><h1>플러레 연습장</h1><p>컴퓨터 파트너와 스텝을 맞추며 거리를 익혀 보세요.</p></div><div class="modes" aria-label="연습 모드"><button id="fixed" aria-pressed="true">고정 상대</button><button id="moving" aria-pressed="false">이동 상대</button></div></section>
 <section class="frame" aria-label="펜싱 연습"><div class="stage" id="stage"><canvas id="scene" tabindex="0" aria-label="1인칭 플러레 피스트. 위아래 방향키로 이동하고 D로 찌르기, 스페이스로 팡트합니다."></canvas>
 <div class="score hud"><div><small>터치</small><strong id="hits">00</strong></div><span>/</span><div><small>시도</small><strong id="tries">00</strong></div></div>
-<button id="toggleGap" class="distance hud" aria-pressed="true" title="거리 숫자 가리기"><span class="rangeIcon">↔</span><span>상대 거리</span><strong id="gap">2.00</strong><small id="unit">m</small></button>
+<button id="toggleGap" class="distance hud" aria-pressed="true" title="거리 숫자 가리기"><span class="readout"><span>상대 거리</span><b><strong id="gap">1.98</strong> <small id="unit">m</small></b></span><span id="tipRow" class="readout"><span>검끝 간격</span><b id="tipGap">—</b></span></button>
 <div id="notice" role="status"></div><div class="view"><i></i> <span id="stepLabel">1인칭 시점</span></div><button id="pause" class="pause" aria-label="일시 정지" title="일시 정지">Ⅱ</button><div id="paused" hidden><span>연습 일시 정지</span><button id="resume">계속하기</button></div></div>
 <div class="strip"><div><span class="stripIcon">≋</span><b>피스트 01</b><i></i>14 m</div><button id="reset"><span aria-hidden="true">↺</span> 처음 위치로</button></div></section>
 <div class="controls"><div class="ctitle"><small>CONTROLS</small><h2>키보드 조작</h2></div><div class="keys"><button data-key="ArrowUp"><kbd>↑</kbd>전진</button><button data-key="ArrowDown"><kbd>↓</kbd>후퇴</button><button data-key="ShiftLeft" aria-pressed="false"><kbd>Shift</kbd>가속</button><button data-key="KeyD"><kbd>D</kbd>찌르기</button><button data-key="Space"><kbd>Space</kbd>팡트</button></div></div>
@@ -54,8 +58,19 @@ const FoilModel = (() => {
     const foot=Math.min(c.foot*lunge,14-s.p-.25,Math.max(0,s.cpu-s.p-.22));
     const hand=.21+(c.arm-.21)*amount;
     const aim=Math.min(1,amount/.72);
-    const bladeForward=.88+.12*ease(aim);
-    return {amount,lunge,body,foot,hand,bladeForward,tip:s.p+body+hand+c.blade*bladeForward};
+    // Put the guard and capped tip in world space once for drawing and scoring.
+    const align=ease(aim);
+    const bladeX=-.17;
+    const bladeY=.44*(1-align)-.035*align;
+    const bladeForward=Math.sqrt(1-bladeX*bladeX-bladeY*bladeY);
+    const direction=[bladeX,bladeY,bladeForward];
+    const origin=s.p+body;
+    const guard=[.252-.082*amount,(c.eye-.21)*(1-amount)+1.00*amount,origin+hand];
+    const tipPoint=guard.map((v,i)=>v+c.blade*direction[i]);
+    const shoulder=[.194,c.eye-.245,origin+.028+.048*amount];
+    const wrist=guard.map((v,i)=>v-.09*direction[i]);
+    const gap=s.cpu-.10-tipPoint[2];
+    return {amount,lunge,body,foot,guard,wrist,shoulder,direction,tipPoint,gap,tip:tipPoint[2]};
   }
   function attack(s,kind){
     if(s.attack)return;
@@ -126,7 +141,7 @@ const FoilModel = (() => {
       // Same front surface used to draw the opponent's lamé.
       const phase=timing[a.kind];
       if(a.kind==='lunge'&&a.t>=phase.extend&&a.t<=phase.release)s.footmark=s.p+.25+p.foot;
-      const gap=s.cpu-.10-p.tip;
+      const gap=p.gap;
       if(a.t<=phase.release) {
         s.attack.closest=Math.min(a.closest,gap);
         if(!a.hit&&gap<=0&&p.amount>.72){a.hit=true;s.hits++;s.feedback={text:'투슈! 유효면에 닿았어요.',until:s.time+1.4,hit:true}}
@@ -174,12 +189,13 @@ const Partner3D = (() => {
   const sleeve=surface([[-1,0],[-.91,.70],[-.62,.96],[.26,1],[.81,.83],[1,.58],[1,0]],10);
   const shin=surface([[-1,0],[-.98,.61],[-.42,.69],[.36,.96],[.88,1],[1,.72],[1,0]],10);
   const jacket=surface([[-1,0],[-1,.70],[-.71,.84],[.12,.98],[.66,1],[.92,.70],[1,.50],[1,0]],16);
+  const blade=surface([[-1,0],[-1,1],[.96,.37],[1,.34],[1,0]],4);
   const cylinder=surface([[-1,0],[-1,1],[1,1],[1,0]],12);
   const palette={white:0xf2f3e8,edge:0xd6ddd1,socks:0xf1f3ea,sole:0x4c6358,
     green:0x528462,lime:0xb4d37b,vest:0xb6c5bf,steel:0xd0dcd8,
     rim:0x63756e,mask:0x354944,eye:0xf8f4d7,pupil:0x223b34};
   const rgb=n=>[(n>>16&255)/255,(n>>8&255)/255,(n&255)/255];
-  function pose(s,reduced){
+  function pose(s,reduced,player=FoilModel.pose(s)){
     const gait=FoilModel.footwork(s.cpu,s.cpuMove,-1);
     const root=s.cpu,parts=[];
     function shape(mesh,center,axes,color,visor=false){parts.push({mesh,center,axes,color,visor})}
@@ -224,7 +240,7 @@ const Partner3D = (() => {
     oval(point(0,.965,.028),[.193,.224,.128],palette.vest,jacket,-.18);
     oval(point(0,1.157,.02),[.121,.06,.095],palette.edge);
     // Sleeves, cuffs and glove retain their pose as the hips transfer weight.
-    const hand=point(-.25,.976,-.32),elbow=point(-.288,.91,-.06);
+    const hand=point(-.12,1.035,-.34),elbow=point(-.192,.932,-.083);
     const freeElbow=point(.316,.985,.13),freeHand=point(.35,1.13,.205);
     function arm(shoulder,bend,wrist){
       link(bend,shoulder,.068,.075,palette.white);
@@ -235,7 +251,7 @@ const Partner3D = (() => {
     }
     arm(point(-.151,1.099,-.014),elbow,hand);
     arm(point(.151,1.092,.068),freeElbow,freeHand);
-    const guard=add(hand,[-.014,.038,-.032]),tip=add(guard,[-.18,.36,-.77]);
+    const guard=add(hand,[.009,.026,-.05]),tip=add(guard,[.103,.134,-.858]);
     link(add(hand,[.023,-.052,.034]),guard,.014,.013,palette.sole,cylinder);
     oval(guard,[.075,.041,.066],palette.steel,round,0,-.72);
     link(guard,tip,.004,.004,palette.steel,cylinder);oval(tip,[.008,.009,.008],palette.green,small);
@@ -252,7 +268,33 @@ const Partner3D = (() => {
         oval(point(x-.003,1.366,-.231),[.005,.006,.003],0xffffff,small);
       }
     }
-    return {parts,feet};
+    // Use the same perspective, lighting and depth buffer for the near arm.
+    // Solve the elbow in a rightward, downward bend plane around the shoulder.
+    const {shoulder,wrist,direction,tipPoint}=player;
+    const handGuard=player.guard;
+    const fullReach=Math.hypot(.17+.09*.17-.194,1.00+.09*.035-(s.config.eye-.245),
+      s.config.arm-.09*Math.sqrt(1-.17**2-.035**2)-.076);
+    const upper=.51*(fullReach+.012),lower=.49*(fullReach+.012);
+    const ray=sub(wrist,shoulder),distance=Math.hypot(...ray),axis=unit(ray);
+    const pole=[.54,-.91,-.22];
+    const outward=unit(sub(pole,scale(axis,dot(pole,axis))));
+    const projection=(upper**2-lower**2+distance**2)/(2*distance);
+    const playerElbow=add(add(shoulder,scale(axis,projection)),scale(outward,Math.sqrt(Math.max(0,upper**2-projection**2))));
+    link(playerElbow,shoulder,.073,.083,palette.white);
+    oval(playerElbow,[.069,.069,.068],palette.edge,small);
+    link(wrist,playerElbow,.057,.066,palette.white);
+    const cuffEnd=add(wrist,scale(sub(playerElbow,wrist),.24));
+    link(add(wrist,scale(sub(playerElbow,wrist),.08)),cuffEnd,.060,.062,palette.green,cylinder);
+    const palm=add(handGuard,scale(direction,-.059));
+    link(add(palm,scale(direction,-.070)),handGuard,.014,.015,palette.sole,cylinder);
+    oval(palm,[.046,.052,.064],palette.white,round);
+    oval(add(palm,[-.031,.022,.006]),[.021,.022,.041],palette.edge,small);
+    // A shallow domed guard perpendicular to the blade and a tapered polygon blade.
+    link(add(handGuard,scale(direction,-.018)),handGuard,.077,.077,palette.rim,cylinder);
+    link(handGuard,add(handGuard,scale(direction,.017)),.076,.076,palette.steel,sleeve);
+    link(handGuard,tipPoint,.0046,.0034,palette.steel,blade);
+    oval(tipPoint,[.006,.006,.006],palette.green,small);
+    return {parts,feet,playerElbow};
   }
 
   // Both renderers consume the same meshes. The GPU depth buffer handles
@@ -293,7 +335,7 @@ const Partner3D = (() => {
     const pos=gl.getAttribLocation(program,'aPosition'),normal=gl.getAttribLocation(program,'aNormal');
     gl.enableVertexAttribArray(pos);gl.enableVertexAttribArray(normal);
     const buffers=new Map();
-    for(const mesh of [round,small,sleeve,shin,cylinder,jacket]){
+    for(const mesh of [round,small,sleeve,shin,cylinder,jacket,blade]){
       const data=[];
       for(const face of mesh.faces){
         const [a,b,c]=face.map(i=>mesh.vertices[i]);
@@ -343,8 +385,8 @@ const Partner3D = (() => {
   }
   function renderer(){
     let gpu=null;try{gpu=gpuRenderer()}catch{ /* Fall back to the same geometry. */ }
-    return (g,s,v,reduced)=>{
-      const {parts,feet}=pose(s,reduced);
+    return (g,s,v,reduced,player)=>{
+      const {parts,feet}=pose(s,reduced,player);
       for(const {foot,x} of feet){
         const d=foot.z-v.cam;if(d<=.08)continue;
         const k=v.f/d;
@@ -375,13 +417,6 @@ function createScene(canvas) {
     g.fillStyle=fill;g.fill();if(edge){g.strokeStyle=edge;g.lineWidth=width;g.stroke()}
   }
   const quad=(points,fill,edge,width)=>polygon(points.map(p=>project(...p)),fill,edge,width);
-  function ball(x,y,rx,ry,color,angle=0){
-    g.beginPath();g.ellipse(x,y,Math.max(.01,rx),Math.max(.01,ry),angle,0,Math.PI*2);g.fillStyle=color;g.fill();
-  }
-  function path(data,fill,edge,width=1){
-    const p=new Path2D(data);g.fillStyle=fill;g.fill(p);
-    if(edge){g.strokeStyle=edge;g.lineWidth=width;g.stroke(p)}
-  }
   function gradient(x1,y1,x2,y2,stops){
     const grad=g.createLinearGradient(x1,y1,x2,y2);
     stops.forEach(([v,c])=>grad.addColorStop(v,c));return grad;
@@ -466,29 +501,7 @@ function createScene(canvas) {
       flatWall(sx+.025,1.08,sx+.32,1.24,sz,s.feedback?.hit?'#d9ff84':'#99be84');
     }
   }
-  const rival=Partner3D.renderer();
-  function weapon(s,p) {
-    const amount=p.amount;
-    const aim=Math.min(1,amount/.72);
-    const handX=.31-.28*aim,handY=(eye-.24)*(1-aim)+.86*aim;
-    const handZ=s.p+p.body+p.hand;
-    const guard=project(handX,handY,handZ);
-    const end=project(handX,handY+Math.sqrt(Math.max(0,1-p.bladeForward*p.bladeForward))*s.config.blade,p.tip);
-    const size=Math.min(H*.27,F*.097/Math.max(.1,handZ-cam));
-    g.save();g.lineCap='round';
-    // Foil tapers from the bell guard to the capped tip.
-    const dx=end[0]-guard[0],dy=end[1]-guard[1],len=Math.max(1,Math.hypot(dx,dy)),nx=-dy/len,ny=dx/len;
-    const base=size*.055,top=Math.max(1.1,size*.009);
-    polygon([[guard[0]+nx*base,guard[1]+ny*base],[end[0]+nx*top,end[1]+ny*top],[end[0]-nx*top,end[1]-ny*top],[guard[0]-nx*base,guard[1]-ny*base]],'#708185','#455b5c',1.2);
-    line(guard,end,'#edf2e6',Math.max(1,size*.014));ball(end[0],end[1],top*1.85,top*2.4,'#71956b');
-    g.translate(...guard);g.scale(size/60,size/60);g.rotate(-.30);
-    path('M 2 47 Q 24 29 42 40 L 112 169 L 15 191 L -10 80Z',gradient(-10,75,85,70,[[0,'#96aaa0'],[.3,'#f5f3df'],[.65,'#e0e4d6'],[1,'#a7b8a9']]),'#84988c',1.4);
-    path('M -8 55 Q -18 25 -6 11 Q 8 1 22 12 L 39 30 Q 44 47 32 61 L 14 72Z','#e5e9d8','#83978b',1.5);
-    path('M -13 54 Q 7 59 29 44 L 36 55 Q 18 72 -8 68Z','#507c57');
-    path('M -59 -1 Q -47 -31 -9 -37 Q 29 -39 57 -9 Q 47 13 10 18 Q -36 18 -59 -1Z',gradient(-53,-28,35,14,[[0,'#9baba6'],[.21,'#f5f5df'],[.50,'#d7e0d7'],[.8,'#9aaea5'],[1,'#718b82']]),'#6b8179',2);
-    path('M -52 1 Q -1 25 54 -9 Q 45 8 17 16 Q -23 24 -52 1Z','#6e887c');
-    g.restore();
-  }
+  const fencers=Partner3D.renderer();
   function overlay(){
     const rim=g.createRadialGradient(W/2,H*.49,Math.min(W,H)*.30,W/2,H*.49,Math.hypot(W*.52,H*.55));
     rim.addColorStop(0,'#1e302800');rim.addColorStop(.69,'#1e302800');rim.addColorStop(1,'#182f295f');g.fillStyle=rim;g.fillRect(0,0,W,H);
@@ -513,7 +526,9 @@ function createScene(canvas) {
     cam=s.p+p.body-.11;
     eye=s.config.eye-(reduced?0:s.stepWave*.018);
     horizon=H*.29;
-    hall(s);rival(g,s,{w:W,h:H,f:F,cam,eye,horizon},reduced);weapon(s,p);overlay();
+    hall(s);
+    fencers(g,s,{w:W,h:H,f:F,cam,eye,horizon},reduced,p);
+    overlay();
   };
 }
 
@@ -532,7 +547,10 @@ function createScene(canvas) {
     const partnerStep=state.cpuMove;
     $('stepLabel').textContent=state.moving?(partnerStep?(partnerStep.end<partnerStep.start?'상대 · 마르셰':'상대 · 롱뻬'):'상대 · 준비 자세'):'1인칭 시점';
     $('hits').textContent=maxCount(state.hits);$('tries').textContent=maxCount(state.tries);
-    $('gap').textContent=showGap?(state.cpu-state.p-FoilModel.pose(state).body).toFixed(2):'숨김';
+    const pose=FoilModel.pose(state);
+    $('gap').textContent=showGap?(state.cpu-state.p-pose.body).toFixed(2):'숨김';
+    $('tipRow').hidden=!showGap;
+    $('tipGap').textContent=Math.max(0,pose.gap).toFixed(2)+' m';
     $('unit').hidden=!showGap;
     $('notice').textContent=state.feedback?.text||(state.time<noteUntil?manualNote:'');
     $('moving').setAttribute('aria-pressed',state.moving);$('fixed').setAttribute('aria-pressed',!state.moving);
@@ -587,7 +605,7 @@ function createScene(canvas) {
   modal.addEventListener('close',()=>{clearKeys();focusGame()});
   modal.addEventListener('click',e=>{if(e.target===modal){const b=modal.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)modal.close()}});
   function open(title,html){clearKeys();$('modalTitle').textContent=title;$('modalContent').innerHTML=html;modal.showModal()}
-  $('help').onclick=()=>open('조작 안내','<p>이동 상대 모드에서는 마르셰 때 앞발이 먼저 나가고, 롱뻬 때 뒷발이 먼저 물러나는 모습을 볼 수 있어요.</p><ul class="helpList"><li><b>↑ / ↓</b> 한 번 누르면 한 걸음, 길게 누르면 연속 이동합니다.</li><li><b>Shift + 방향키</b> 같은 보폭으로 걸음 주기를 줄입니다.</li><li><b>D</b> 현재 위치에서 찌르고 회수합니다.</li><li><b>Space</b> 팡트 후 준비 자세로 돌아옵니다.</li></ul><p class="hint">화면 아래 버튼으로도 연습할 수 있어요. 가속 버튼은 누를 때마다 켜지거나 꺼집니다. 상대 거리는 두 선수의 몸통 기준 거리입니다.</p>');
+  $('help').onclick=()=>open('조작 안내','<p>이동 상대 모드에서는 마르셰 때 앞발이 먼저 나가고, 롱뻬 때 뒷발이 먼저 물러나는 모습을 볼 수 있어요.</p><ul class="helpList"><li><b>↑ / ↓</b> 한 번 누르면 한 걸음, 길게 누르면 연속 이동합니다.</li><li><b>Shift + 방향키</b> 같은 보폭으로 걸음 주기를 줄입니다.</li><li><b>D</b> 현재 위치에서 찌르고 회수합니다.</li><li><b>Space</b> 팡트 후 준비 자세로 돌아옵니다.</li></ul><p class="hint">화면 아래 버튼으로도 연습할 수 있어요. 가속 버튼은 누를 때마다 켜지거나 꺼집니다. 상대 거리는 두 몸통 사이의 거리입니다. 검끝 간격은 내 검끝에서 상대 조끼 앞면까지 피스트 방향으로 남은 거리입니다.</p>');
   const labels={step:'마르셰 한 걸음',retreat:'후퇴 한 걸음',foot:'팡트 앞발 이동',body:'팡트 몸통 이동',arm:'최대 전방 손 위치¹',blade:'가드에서 검끝까지',eye:'준비 자세 눈높이'};
   $('settings').onclick=()=>{
     const fields=Object.entries(labels).map(([key,label])=>{

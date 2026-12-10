@@ -251,7 +251,7 @@ const Partner3D = (() => {
     }
     arm(point(-.151,1.099,-.014),elbow,hand);
     arm(point(.151,1.092,.068),freeElbow,freeHand);
-    const guard=add(hand,[.009,.026,-.05]),tip=add(guard,[.103,.134,-.858]);
+    const guard=add(hand,[.009,.026,-.05]),tip=add(guard,[.103,.385,-0.778393]);
     link(add(hand,[.023,-.052,.034]),guard,.014,.013,palette.sole,cylinder);
     oval(guard,[.075,.041,.066],palette.steel,round,0,-.72);
     link(guard,tip,.004,.004,palette.steel,cylinder);oval(tip,[.008,.009,.008],palette.green,small);
